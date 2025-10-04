@@ -1,0 +1,59 @@
+name: infinity_ai
+description: Advanced multimodal AI assistant with voice, vision, and AR capabilities
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # AI and Chat
+  google_generative_ai: ^0.4.0
+  dash_chat_2: ^0.0.21
+
+  # Voice and Speech
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.0.2
+
+  # Vision and Camera
+  camera: ^0.11.0
+  image_picker: ^1.0.7
+  flutter_tesseract_ocr: ^0.4.23
+
+  # File System and Storage
+  file_picker: ^8.0.0
+  path_provider: ^2.1.2
+  permission_handler: ^11.3.1
+
+  # HTTP and APIs
+  http: ^1.2.1
+  dio: ^5.4.2
+
+  # UI Components
+  flutter_markdown: ^0.7.1
+  syntax_highlight: ^0.2.0
+  lottie: ^3.1.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Calendar and Tasks
+  table_calendar: ^3.0.9
+
+  # AR/VR
+  arcore_flutter_plugin: ^0.0.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/animations/
+    - assets/images/
